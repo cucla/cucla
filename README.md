@@ -1,14 +1,14 @@
 # Hi 👋, I'm Tamara
 Senior Software Developer | C++ • Python • ML & AI
 
-<img align="right" src="./assets/FishButterfly.gif" alt="Coding Animation" width="220" />
+<img align="left" src="./assets/FishButterfly.gif" alt="Coding Animation" width="180" />
 
-- 🔭 Exploring **ML, LLM fundamentals, and C++ low-latency systems**
-- 💬 Ask me about **C++, Python, system design, and market data architectures**
-- ⚡ Charging my soul..
-- 📫 Connect on [LinkedIn](https://www.linkedin.com/in/tamara-vasylenko-63b575160/)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🔭 Exploring **ML, LLM fundamentals, and C++ low-latency systems**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;💬 Ask me about **C++, Python, system design, and market data architectures**<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚡ Charging my soul..<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;📫 Connect on [LinkedIn](https://linkedin.com)
 
-<br clear="right"/>
+<br clear="left"/>
 
 
 <h3 align="left">Languages and Tools:</h3>
